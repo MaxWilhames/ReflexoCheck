@@ -1,0 +1,7 @@
+{
+  "name": "ReflexoCheck",
+  "description": "Aplicativo médico avançado para triagem do reflexo vermelho ocular utilizando visão computacional e IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
